@@ -5,5 +5,5 @@ Made by breeding tier 1 flowers together, tier 2 flowers produce minor but usefu
 **Recipe**: _Hermit Purple + Brandflower_
 
 - Produces light when placed, as bright a torch.
-- The flowers can be used a fuel (better than planks, worse than coal).
+- The flowers can be used a fuel (better than logs, worse than coal).
 - The honey grants Night Vision for 3 minutes when drunk.
