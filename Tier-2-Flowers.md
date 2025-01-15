@@ -6,4 +6,14 @@ Made by breeding tier 1 flowers together, tier 2 flowers produce minor but usefu
 
 - Produces light when placed, as bright a torch.
 - The flowers can be used a fuel (better than logs, worse than coal).
-- The honey grants Night Vision for 3 minutes when drunk.
+- The honey grants Night Vision for 3:00 when drunk.
+
+## Breeze Clover
+
+**Recipe**: _Patina Flower + Viridelphia_
+
+- It's a "flower bed" plant, like pink petals. You can place up to 4 breeze clovers on the same block.
+- A single clover will break any fall, just like water.
+- Adding more clovers will cause you to "bounce" if you land on them.
+- The more clovers you add, the higher you'll bounce.
+- The honey grants Slow Falling to 1:30 when drunk.
